@@ -17,6 +17,7 @@ Along with AI tools, I also do SEO for businesses in the UK, Dubai and Pakistan:
 - **SEO, AEO, AIO & GEO** — rank on Google and on AI search
 - **On-page SEO** — titles, headings, content and internal links
 - **Local SEO & keyword research** — the right keywords for the right area
+- **Websites too** — I also build websites along with SEO, so the site is fast, clean and ready to rank
 
 ## Featured projects
 
